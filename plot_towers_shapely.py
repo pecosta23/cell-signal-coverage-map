@@ -11,7 +11,7 @@ df = pd.read_csv("csvs/signal_data_total.csv", header=None, names=[
 ])
 
 # pontos com sinal fraco
-weak_signal = df[df["signalStrength"] < -100]
+weak_signal = df[df["signalStrength"] < -400]
 
 # clustering inicial
 coords = weak_signal[["latitude", "longitude"]].to_numpy()
@@ -91,5 +91,5 @@ for i, area in enumerate(areas):
         fill_opacity=0.1
     ).add_to(m)
 
-m.save("mapa_antenas_otimizadas.html")
+m.save("mapa_antenas_otimizadas1.html")
 print("Mapa otimizado salvo")
