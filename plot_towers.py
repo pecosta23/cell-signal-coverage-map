@@ -4,7 +4,7 @@ from sklearn.cluster import DBSCAN
 import numpy as np
 
 # dados
-df = pd.read_csv("csvs/signal_data_29-30.csv", header=None, names=[
+df = pd.read_csv("csvs/signal_data_total.csv", header=None, names=[
     "timestamp", "latitude", "longitude", "operatorName", "networkType", "signalStrength"
 ])
 
