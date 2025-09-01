@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("csvs/signal_data_total.csv", header=None, names=[
+df = pd.read_csv("csvs/signal_data_total2.csv", header=None, names=[
     "timestamp", "latitude", "longitude", "operatorName", "networkType", "signalStrength"
 ])
 

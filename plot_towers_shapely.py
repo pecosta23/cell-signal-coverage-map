@@ -6,7 +6,7 @@ from shapely.ops import unary_union
 from geopy.distance import distance
 
 # dados
-df = pd.read_csv("csvs/signal_data_total.csv", header=None, names=[
+df = pd.read_csv("csvs/signal_data_total2.csv", header=None, names=[
     "timestamp", "latitude", "longitude", "operatorName", "networkType", "signalStrength"
 ])
 
