@@ -1,13 +1,19 @@
-# SignalCollector
+# Cell Signal Coverage Map
 
-Signal collector is a test that I made with android and python.
+I built a small Android app that logs **timestamp, latitude, longitude, operator, network type and signal strength** to CSV, then walked, biked and drove around the city collecting **~13,000 readings**. These scripts turn that data into coverage maps and suggest where new towers would help most.
 
-I developed an app on android that writes informations like timestamp, longitude, latitude and singal data from my cel on a csv file.
+👉 Result: open `mapa_antenas_otimizadas.html` (interactive Folium map).
 
-Then, I just got around the city with my phone, by car, bicylcle or at foot.
+## Analysis
 
-After that I used some os this codes to give me more information at my 13k lines CSV file and treated it.
+| Script | What it does |
+|---|---|
+| `plot_strength.py` | signal strength heatmap |
+| `plot_interactive.py` | interactive map of every reading |
+| `plot_towers.py` | clusters weak-signal points with **DBSCAN** and proposes tower sites |
+| `plot_towers_diameter.py` | draws each proposed tower's coverage radius |
+| `plot_towers_shapely.py` | merges coverage polygons (**Shapely**) to measure how much of the weak area is covered |
 
-The result com be seen at "
+## Stack
 
-
+Kotlin (collector app) · Python · pandas · scikit-learn (DBSCAN) · Shapely · geopy · Folium · matplotlib
